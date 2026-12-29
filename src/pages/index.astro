@@ -150,208 +150,336 @@ import Layout from '../layouts/Layout.astro';
 
 
     
-<!-- What We Build Section -->
-<section id="services" class="border-t border-white/10 bg-slate-900/40">
 
-  <div class="max-w-7xl mx-auto px-6 py-24 md:py-32">
+<!-- WHAT WE BUILD SECTION -->
+<section id="services" class="px-6 py-24 bg-[#080D1A] text-white">
 
-    <!-- Section Heading -->
-    <div class="max-w-3xl mx-auto text-center mb-16">
+  <div class="max-w-7xl mx-auto">
 
-      <p class="text-blue-400 font-semibold uppercase tracking-[3px] text-sm">
-        What We Build
+    <!-- SECTION HEADING -->
+    <div class="text-center max-w-3xl mx-auto mb-16">
+
+      <p class="text-blue-400 font-semibold tracking-widest uppercase text-sm mb-4">
+        Our Expertise
       </p>
 
-      <h2 class="text-3xl md:text-5xl font-bold text-white mt-5">
-        Digital Solutions for
-        <span class="text-blue-500">Real Business Needs.</span>
+      <h2 class="text-3xl md:text-5xl font-bold mb-6">
+        What We Build
       </h2>
 
-      <p class="text-gray-400 mt-6 leading-8">
-        From business websites to powerful software applications,
-        we build digital solutions that help businesses move forward.
+      <p class="text-gray-400 text-lg leading-relaxed">
+        Engineering the technology behind your next big idea.
+        From software engineering to data intelligence, security and
+        cloud infrastructure, we deliver technology solutions that
+        help businesses build, operate and grow.
       </p>
 
     </div>
 
-    <!-- Service Cards -->
-    <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
 
-      <!-- Website Development -->
+    <!-- FOUR TECHNOLOGY DIVISIONS -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-7">
+
+
+      <!-- 01 SOFTWARE ENGINEERING -->
       <a
-        href="/web-development"
-        class="group border border-white/10 bg-slate-950 p-8 rounded-2xl hover:border-blue-500/50 hover:-translate-y-1 transition-all duration-300"
+        href="/software-engineering"
+        class="division-card group"
       >
 
-        <div class="w-14 h-14 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-7">
+        <div class="division-icon">
 
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="4" width="18" height="16" rx="2"/>
-            <path d="M3 9h18M8 4v5"/>
+          <svg xmlns="http://www.w3.org/2000/svg"
+            width="32" height="32" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+
+            <polyline points="16 18 22 12 16 6"/>
+            <polyline points="8 6 2 12 8 18"/>
+            <line x1="14" y1="4" x2="10" y2="20"/>
+
           </svg>
 
         </div>
 
-        <h3 class="text-xl font-bold text-white mb-4">
-          Website Development
-        </h3>
+        <p class="division-number">01 / TECHNOLOGY DIVISION</p>
 
-        <p class="text-gray-400 text-sm leading-7">
-          We design and develop modern, responsive websites
-          that establish your online presence and help your business grow.
+        <h3>Software Engineering</h3>
+
+        <p class="division-description">
+          Engineering digital products and software solutions
+          designed around modern business needs.
         </p>
 
-        <span class="inline-block mt-7 text-blue-400 text-sm font-semibold group-hover:text-blue-300">
-          Explore Website Development →
-        </span>
+        <div class="service-list">
+
+          <span>Website Development</span>
+          <span>Web Applications</span>
+          <span>Custom Software</span>
+          <span>Mobile Applications</span>
+
+        </div>
+
+        <div class="division-link">
+          Explore Division <span>→</span>
+        </div>
 
       </a>
 
-      <!-- Web Applications -->
+
+      <!-- 02 DATA & INTELLIGENCE -->
       <a
-        href="/web-applications"
-        class="group border border-white/10 bg-slate-950 p-8 rounded-2xl hover:border-blue-500/50 hover:-translate-y-1 transition-all duration-300"
+        href="/data-intelligence"
+        class="division-card group"
       >
 
-        <div class="w-14 h-14 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-7">
+        <div class="division-icon">
 
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="3" y="3" width="18" height="18" rx="2"/>
-            <path d="M3 9h18M9 21V9"/>
+          <svg xmlns="http://www.w3.org/2000/svg"
+            width="32" height="32" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+
+            <ellipse cx="12" cy="5" rx="9" ry="3"/>
+            <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5"/>
+            <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3"/>
+
           </svg>
 
         </div>
 
-        <h3 class="text-xl font-bold text-white mb-4">
-          Web Applications
-        </h3>
+        <p class="division-number">02 / TECHNOLOGY DIVISION</p>
 
-        <p class="text-gray-400 text-sm leading-7">
-          We build interactive platforms, dashboards and
-          business applications that simplify daily operations.
+        <h3>Data & Intelligence</h3>
+
+        <p class="division-description">
+          Transforming business data into organised information,
+          meaningful insights and smarter decisions.
         </p>
 
-        <span class="inline-block mt-7 text-blue-400 text-sm font-semibold group-hover:text-blue-300">
-          Explore Web Applications →
-        </span>
+        <div class="service-list">
+
+          <span>Database Management</span>
+          <span>Data Analytics</span>
+          <span>Business Intelligence (BI)</span>
+
+        </div>
+
+        <div class="division-link">
+          Explore Division <span>→</span>
+        </div>
 
       </a>
 
-      <!-- Custom Software -->
+
+      <!-- 03 SECURITY & RELIABILITY -->
       <a
-        href="/custom-software"
-        class="group border border-white/10 bg-slate-950 p-8 rounded-2xl hover:border-blue-500/50 hover:-translate-y-1 transition-all duration-300"
+        href="/security-reliability"
+        class="division-card group"
       >
 
-        <div class="w-14 h-14 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-7">
+        <div class="division-icon">
 
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <path d="m8 8-4 4 4 4M16 8l4 4-4 4M14 4l-4 16"/>
+          <svg xmlns="http://www.w3.org/2000/svg"
+            width="32" height="32" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+
+            <path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11z"/>
+            <path d="m9 12 2 2 4-4"/>
+
           </svg>
 
         </div>
 
-        <h3 class="text-xl font-bold text-white mb-4">
-          Custom Software
-        </h3>
+        <p class="division-number">03 / TECHNOLOGY DIVISION</p>
 
-        <p class="text-gray-400 text-sm leading-7">
-          We develop tailored software solutions designed
-          around your unique business requirements.
+        <h3>Security & Reliability</h3>
+
+        <p class="division-description">
+          Keeping digital products secure, tested, stable
+          and dependable throughout their lifecycle.
         </p>
 
-        <span class="inline-block mt-7 text-blue-400 text-sm font-semibold group-hover:text-blue-300">
-          Explore Custom Software →
-        </span>
+        <div class="service-list">
+
+          <span>Cybersecurity</span>
+          <span>Quality Assurance (QA)</span>
+          <span>Software Testing</span>
+          <span>Maintenance & Support</span>
+
+        </div>
+
+        <div class="division-link">
+          Explore Division <span>→</span>
+        </div>
 
       </a>
 
-      <!-- Maintenance & Support -->
+
+      <!-- 04 CLOUD & DEVOPS -->
       <a
-        href="/maintenance-support"
-        class="group border border-white/10 bg-slate-950 p-8 rounded-2xl hover:border-blue-500/50 hover:-translate-y-1 transition-all duration-300"
+        href="/cloud-devops"
+        class="division-card group"
       >
 
-        <div class="w-14 h-14 rounded-xl bg-blue-500/10 text-blue-400 flex items-center justify-center mb-7">
+        <div class="division-icon">
 
-          <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
-            viewBox="0 0 24 24" fill="none" stroke="currentColor"
-            stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="3"/>
-            <path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1-1.8 1.8-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.5v.1h-2.5v-.1a1.7 1.7 0 0 0-1-1.5 1.7 1.7 0 0 0-1.9.3l-.1.1-1.8-1.8.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.5-1H6.5v-2.5h.1a1.7 1.7 0 0 0 1.5-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1 1.8-1.8.1.1a1.7 1.7 0 0 0 1.9.3 1.7 1.7 0 0 0 1-1.5V5h2.5v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.9-.3l.1-.1 1.8 1.8-.1.1a1.7 1.7 0 0 0-.3 1.9 1.7 1.7 0 0 0 1.5 1h.1v2.5h-.1a1.7 1.7 0 0 0-1.5 1Z"/>
+          <svg xmlns="http://www.w3.org/2000/svg"
+            width="32" height="32" viewBox="0 0 24 24"
+            fill="none" stroke="currentColor"
+            stroke-width="1.7" stroke-linecap="round"
+            stroke-linejoin="round">
+
+            <path d="M20 16.2A4.5 4.5 0 0 0 18 7.5h-1.3A6 6 0 1 0 6 16.2"/>
+            <path d="M12 12v9"/>
+            <path d="m8 17 4 4 4-4"/>
+
           </svg>
 
         </div>
 
-        <h3 class="text-xl font-bold text-white mb-4">
-          Maintenance & Support
-        </h3>
+        <p class="division-number">04 / TECHNOLOGY DIVISION</p>
 
-        <p class="text-gray-400 text-sm leading-7">
-          We provide ongoing technical support, updates
-          and improvements to keep your digital products running smoothly.
+        <h3>Cloud & DevOps</h3>
+
+        <p class="division-description">
+          Building and managing the infrastructure that powers
+          reliable, scalable digital products.
         </p>
 
-        <span class="inline-block mt-7 text-blue-400 text-sm font-semibold group-hover:text-blue-300">
-          Explore Maintenance & Support →
-        </span>
+        <div class="service-list">
+
+          <span>Cloud Infrastructure</span>
+          <span>Deployment & Automation</span>
+          <span>Infrastructure Management</span>
+          <span>Scaling & Performance</span>
+
+        </div>
+
+        <div class="division-link">
+          Explore Division <span>→</span>
+        </div>
 
       </a>
-
-<!-- DATABASE MANAGEMENT CARD -->
-<a
-  href="/database-management"
-  class="group block p-8 rounded-2xl border border-white/10 bg-[#111C30] hover:border-blue-500/60 hover:bg-[#14223A] transition-all duration-300"
->
-  <!-- DATABASE ICON -->
-  <div class="w-14 h-14 rounded-xl bg-blue-500/10 flex items-center justify-center mb-6 group-hover:bg-blue-500/20 transition">
-
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="30"
-      height="30"
-      viewBox="0 0 24 24"
-      fill="none"
-      stroke="currentColor"
-      stroke-width="1.7"
-      stroke-linecap="round"
-      stroke-linejoin="round"
-      class="text-blue-400"
-    >
-      <ellipse cx="12" cy="5" rx="9" ry="3" />
-      <path d="M3 5v14c0 1.66 4.03 3 9 3s9-1.34 9-3V5" />
-      <path d="M3 12c0 1.66 4.03 3 9 3s9-1.34 9-3" />
-    </svg>
-
-  </div>
-
-  <h3 class="text-xl font-bold text-white mb-3 group-hover:text-blue-400 transition">
-    Database Management
-  </h3>
-
-  <p class="text-gray-400 leading-relaxed mb-5">
-    Design, develop and manage reliable databases that keep your business
-    information organised, secure and accessible.
-  </p>
-
-  <span class="text-blue-400 font-semibold text-sm inline-flex items-center gap-2">
-    Explore Service
-    <span class="group-hover:translate-x-1 transition-transform">→</span>
-  </span>
-</a>
-
 
     </div>
 
   </div>
 
 </section>
+
+
+<!-- DIVISION CARD STYLES -->
+<style>
+
+  .division-card {
+    display: block;
+    padding: 36px;
+    background: #111C30;
+    border: 1px solid #1E2D46;
+    border-radius: 16px;
+    transition: all 0.3s ease;
+  }
+
+  .division-card:hover {
+    transform: translateY(-6px);
+    border-color: #3B82F6;
+    background: #14223A;
+  }
+
+  .division-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 12px;
+    background: rgba(37, 99, 235, 0.15);
+    color: #60A5FA;
+    margin-bottom: 28px;
+    transition: all 0.3s ease;
+  }
+
+  .division-card:hover .division-icon {
+    background: rgba(37, 99, 235, 0.25);
+    transform: translateY(-3px);
+  }
+
+  .division-number {
+    color: #60A5FA;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 14px;
+  }
+
+  .division-card h3 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 14px;
+    transition: color 0.3s ease;
+  }
+
+  .division-card:hover h3 {
+    color: #60A5FA;
+  }
+
+  .division-description {
+    color: #9CA3AF;
+    line-height: 1.8;
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .service-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .service-list span {
+    padding: 9px 13px;
+    border-radius: 7px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    color: #D1D5DB;
+    font-size: 13px;
+  }
+
+  .division-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #60A5FA;
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .division-link span {
+    transition: transform 0.3s ease;
+  }
+
+  .division-card:hover .division-link span {
+    transform: translateX(5px);
+  }
+
+  @media (max-width: 640px) {
+    .division-card {
+      padding: 26px;
+    }
+
+    .division-card h3 {
+      font-size: 23px;
+    }
+  }
+
+</style>
+
 
 
 
