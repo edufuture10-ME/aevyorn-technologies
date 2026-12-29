@@ -1,0 +1,189 @@
+
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Research & Development | Aevyron Technologies">
+
+  <main class="min-h-screen bg-slate-950 text-white">
+
+    <!-- Navigation -->
+    <header class="border-b border-white/10">
+      <nav class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+        <a href="/" class="text-2xl font-bold tracking-tight">
+          AEVYRON<span class="text-blue-500">.</span>
+          <span class="block text-[10px] tracking-[4px] text-gray-400">
+            TECHNOLOGIES
+          </span>
+        </a>
+        <a href="/" class="text-gray-300 hover:text-blue-400 transition">
+          ← Back to Home
+        </a>
+      </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="max-w-7xl mx-auto px-6 py-28 md:py-36 text-center">
+      <p class="text-blue-400 uppercase tracking-[4px] text-sm font-semibold">
+        Research & Development
+      </p>
+
+      <h1 class="text-4xl md:text-6xl font-bold mt-7 leading-tight">
+        Researching Today.
+        <span class="text-blue-500">Building Tomorrow.</span>
+      </h1>
+
+      <p class="text-gray-400 text-lg max-w-3xl mx-auto mt-8 leading-8">
+        We explore emerging technologies, experiment with new ideas
+        and investigate better ways to solve complex problems through software.
+      </p>
+    </section>
+
+    <!-- Introduction -->
+    <section class="border-t border-white/10 bg-slate-900/40">
+      <div class="max-w-6xl mx-auto px-6 py-24 grid md:grid-cols-2 gap-14 items-center">
+        <div>
+          <p class="text-blue-400 uppercase tracking-widest text-sm font-semibold">
+            Our Purpose
+          </p>
+          <h2 class="text-3xl md:text-4xl font-bold mt-5">
+            Innovation Begins With
+            <span class="text-blue-500">Curiosity.</span>
+          </h2>
+        </div>
+
+        <p class="text-gray-400 leading-8">
+          Technology is constantly evolving. Our Research & Development
+          initiative focuses on understanding these changes, testing
+          promising approaches and discovering opportunities to create
+          useful digital solutions.
+        </p>
+      </div>
+    </section>
+
+    <!-- Research Areas -->
+    <section class="max-w-7xl mx-auto px-6 py-24">
+      <div class="text-center max-w-3xl mx-auto mb-16">
+        <p class="text-blue-400 uppercase tracking-widest text-sm font-semibold">
+          Areas of Exploration
+        </p>
+        <h2 class="text-3xl md:text-5xl font-bold mt-5">
+          What We <span class="text-blue-500">Explore</span>
+        </h2>
+        <p class="text-gray-400 mt-6 leading-7">
+          We are interested in technologies that can create meaningful
+          improvements in how people and businesses work.
+        </p>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+
+        <article class="p-8 rounded-2xl border border-white/10 bg-slate-900">
+          <h3 class="text-xl font-bold text-white">Artificial Intelligence</h3>
+          <p class="text-gray-400 text-sm leading-7 mt-4">
+            Exploring intelligent systems, machine learning and
+            practical AI-powered applications.
+          </p>
+        </article>
+
+        <article class="p-8 rounded-2xl border border-white/10 bg-slate-900">
+          <h3 class="text-xl font-bold text-white">Automation</h3>
+          <p class="text-gray-400 text-sm leading-7 mt-4">
+            Investigating ways to simplify repetitive tasks and
+            improve business workflows.
+          </p>
+        </article>
+
+        <article class="p-8 rounded-2xl border border-white/10 bg-slate-900">
+          <h3 class="text-xl font-bold text-white">Emerging Technologies</h3>
+          <p class="text-gray-400 text-sm leading-7 mt-4">
+            Studying new technologies and evaluating their
+            potential real-world applications.
+          </p>
+        </article>
+
+        <article class="p-8 rounded-2xl border border-white/10 bg-slate-900">
+          <h3 class="text-xl font-bold text-white">Software Architecture</h3>
+          <p class="text-gray-400 text-sm leading-7 mt-4">
+            Exploring scalable, secure and maintainable ways
+            to design software systems.
+          </p>
+        </article>
+
+        <article class="p-8 rounded-2xl border border-white/10 bg-slate-900">
+          <h3 class="text-xl font-bold text-white">Data & Analytics</h3>
+          <p class="text-gray-400 text-sm leading-7 mt-4">
+            Exploring how data can support better decisions
+            and more useful digital products.
+          </p>
+        </article>
+
+        <article class="p-8 rounded-2xl border border-white/10 bg-slate-900">
+          <h3 class="text-xl font-bold text-white">Product Innovation</h3>
+          <p class="text-gray-400 text-sm leading-7 mt-4">
+            Investigating ideas and testing concepts that
+            could become practical software products.
+          </p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Process -->
+    <section class="border-t border-white/10 bg-slate-900/40">
+      <div class="max-w-7xl mx-auto px-6 py-24">
+        <div class="text-center mb-16">
+          <p class="text-blue-400 uppercase tracking-widest text-sm font-semibold">
+            Our Method
+          </p>
+          <h2 class="text-3xl md:text-5xl font-bold mt-5">
+            From Research to <span class="text-blue-500">Reality.</span>
+          </h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-5 gap-5">
+          {[
+            { number: '01', title: 'Research', description: 'Understand the problem and explore possible solutions.' },
+            { number: '02', title: 'Experiment', description: 'Test different technologies and approaches.' },
+            { number: '03', title: 'Prototype', description: 'Create early versions to explore an idea.' },
+            { number: '04', title: 'Validate', description: 'Evaluate results, limitations and feasibility.' },
+            { number: '05', title: 'Build', description: 'Develop practical solutions from validated ideas.' }
+          ].map((step) => (
+            <div class="p-6 rounded-2xl border border-white/10 bg-slate-950">
+              <span class="text-blue-500 text-3xl font-bold">{step.number}</span>
+              <h3 class="text-xl font-bold mt-5">{step.title}</h3>
+              <p class="text-gray-400 text-sm leading-7 mt-3">{step.description}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- Vision -->
+    <section class="max-w-5xl mx-auto px-6 py-28 text-center">
+      <p class="text-blue-400 uppercase tracking-widest text-sm font-semibold">
+        Looking Ahead
+      </p>
+      <h2 class="text-3xl md:text-5xl font-bold mt-5">
+        Building What Comes <span class="text-blue-500">Next.</span>
+      </h2>
+      <p class="text-gray-400 text-lg leading-8 mt-7">
+        We believe meaningful innovation comes from asking better questions,
+        testing ideas and continuously learning. Our goal is to turn
+        promising discoveries into technology that makes a difference.
+      </p>
+      <a href="/#contact"
+        class="inline-block mt-10 bg-blue-600 hover:bg-blue-700 px-8 py-4 rounded-lg font-semibold transition">
+        Discuss an Idea →
+      </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="border-t border-white/10 py-8 text-center">
+      <p class="text-gray-500 text-sm">
+        © {new Date().getFullYear()} Aevyron Technologies. All rights reserved.
+      </p>
+    </footer>
+
+  </main>
+</Layout>
