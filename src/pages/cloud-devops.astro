@@ -1,0 +1,234 @@
+
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="Cloud & DevOps | Aevyron Technologies">
+  <main class="page">
+    <section class="hero">
+      <span class="eyebrow">CLOUD & DEVOPS</span>
+      <h1>Build it. Deploy it. <span>Keep it moving.</span></h1>
+      <p>
+        We make software easier to deploy, manage and scale with reliable
+        cloud infrastructure and automation.
+      </p>
+    </section>
+
+    <section class="services">
+      <div class="section-heading">
+        <span class="eyebrow">OUR CAPABILITIES</span>
+        <h2>What We Do</h2>
+      </div>
+
+      <div class="service-grid">
+        <article class="service-card">
+          <span class="number">01</span>
+          <h3>Cloud Infrastructure</h3>
+          <p>Give your applications a dependable place to run.</p>
+        </article>
+
+        <article class="service-card">
+          <span class="number">02</span>
+          <h3>Deployment & Automation</h3>
+          <p>Take repetitive work out of the release process.</p>
+        </article>
+
+        <article class="service-card">
+          <span class="number">03</span>
+          <h3>Infrastructure Management</h3>
+          <p>Keep your systems organised, monitored and running.</p>
+        </article>
+
+        <article class="service-card">
+          <span class="number">04</span>
+          <h3>Scaling & Performance</h3>
+          <p>Help your technology handle growing demands.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <span class="eyebrow">BUILT FOR GROWTH</span>
+      <h2>Less Manual Work.<br /><span>More Reliable Systems.</span></h2>
+    </section>
+
+    <section class="cta">
+      <span class="eyebrow">LET'S BUILD SOMETHING BETTER</span>
+      <h2>Ready to move beyond the basics?</h2>
+      <p>
+        Let's build a better foundation for your technology.
+      </p>
+      <a href="/#contact" class="cta-button">Let's get started <span>↗</span></a>
+    </section>
+  </main>
+</Layout>
+
+<style>
+  .page {
+    color: #eaf0ff;
+    background: #080d1b;
+  }
+
+  .hero {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 145px 7% 115px;
+  }
+
+  .eyebrow {
+    display: inline-block;
+    color: #4b9cff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 24px;
+  }
+
+  h1 {
+    max-width: 850px;
+    font-size: clamp(3rem, 7vw, 5.8rem);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 0;
+  }
+
+  h1 span,
+  .statement h2 span {
+    color: #438fff;
+  }
+
+  .hero p {
+    max-width: 650px;
+    margin-top: 28px;
+    color: #a5b1c9;
+    font-size: 1.1rem;
+    line-height: 1.8;
+  }
+
+  .services {
+    padding: 100px 7%;
+    background: #0c1426;
+  }
+
+  .section-heading {
+    max-width: 1100px;
+    margin: 0 auto 45px;
+  }
+
+  .section-heading h2 {
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    margin: 0;
+    letter-spacing: -1px;
+  }
+
+  .service-grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+  }
+
+  .service-card {
+    padding: 35px;
+    border: 1px solid #1d2b45;
+    border-radius: 14px;
+    background: #101b30;
+    transition: border-color 0.25s, transform 0.25s;
+  }
+
+  .service-card:hover {
+    border-color: #438fff;
+    transform: translateY(-5px);
+  }
+
+  .number {
+    color: #438fff;
+    font-size: 0.8rem;
+    font-weight: 700;
+  }
+
+  .service-card h3 {
+    margin: 24px 0 12px;
+    font-size: 1.35rem;
+  }
+
+  .service-card p {
+    color: #a5b1c9;
+    line-height: 1.7;
+    margin: 0;
+  }
+
+  .statement {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 120px 7%;
+  }
+
+  .statement h2 {
+    font-size: clamp(2.5rem, 6vw, 4.5rem);
+    line-height: 1.15;
+    letter-spacing: -2px;
+    margin: 0;
+  }
+
+  .cta {
+    padding: 110px 7%;
+    text-align: center;
+    background: linear-gradient(135deg, #101c35, #0b1224);
+  }
+
+  .cta h2 {
+    font-size: clamp(2rem, 4vw, 3.3rem);
+    letter-spacing: -1px;
+    margin: 0;
+  }
+
+  .cta p {
+    color: #a5b1c9;
+    margin: 20px 0 32px;
+    line-height: 1.7;
+  }
+
+  .cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 15px;
+    padding: 15px 25px;
+    border-radius: 7px;
+    background: #347fe8;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.25s;
+  }
+
+  .cta-button:hover {
+    background: #2268ca;
+  }
+
+  @media (max-width: 650px) {
+    .hero {
+      padding-top: 100px;
+      padding-bottom: 80px;
+    }
+
+    h1 {
+      letter-spacing: -1.5px;
+    }
+
+    .service-grid {
+      grid-template-columns: 1fr;
+    }
+
+    .service-card {
+      padding: 28px;
+    }
+
+    .services,
+    .statement {
+      padding-top: 75px;
+      padding-bottom: 75px;
+    }
+  }
+</style>

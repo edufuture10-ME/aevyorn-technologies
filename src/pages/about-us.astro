@@ -1,0 +1,479 @@
+
+---
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="About Aevyron | Aevyron Technologies">
+  <main class="about-page">
+
+    <!-- Hero -->
+    <section class="hero">
+      <span class="eyebrow">ABOUT AEVYRON</span>
+
+      <h1>
+        Small team.<br />
+        Deep thinking.<br />
+        <span>Meaningful work.</span>
+      </h1>
+
+      <p class="hero-description">
+        We are not a company built around headcount. We are a small team
+        of curious minds who spend more time understanding, researching
+        and solving problems than simply writing code.
+      </p>
+
+      <div class="hero-note">
+        <span class="note-line"></span>
+        <p>
+          We don't hire people to repeat tasks. We bring people together
+          to rethink how things can be done.
+        </p>
+      </div>
+
+      <div class="hero-decoration">
+        <span>THINK</span>
+        <span>QUESTION</span>
+        <span>CREATE</span>
+      </div>
+    </section>
+
+    <!-- Small Team -->
+    <section class="team-section">
+      <div class="section-number">01 / OUR APPROACH</div>
+
+      <div class="team-content">
+        <h2>
+          Do you need a big team to make a big impact?
+          <span>We don't think so.</span>
+        </h2>
+
+        <p>
+          A focused team of seven, with the right skills, clear thinking
+          and a shared purpose, can deliver meaningful solutions without
+          unnecessary layers.
+        </p>
+      </div>
+
+      <div class="team-visual">
+        <div class="team-count">
+          <strong>07</strong>
+          <span>MINDS. ONE PURPOSE.</span>
+        </div>
+        <div class="team-lines">
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Thinking -->
+    <section class="thinking-section">
+      <div class="section-number">02 / HOW WE THINK</div>
+
+      <div class="thinking-content">
+        <span class="eyebrow">UNDERSTAND BEFORE BUILDING</span>
+
+        <h2>
+          We question<br />
+          <span>before we create.</span>
+        </h2>
+
+        <p>
+          Not every problem needs an application. Not every idea needs
+          complex technology. Sometimes the smartest solution is the
+          simplest one.
+        </p>
+
+        <p>
+          That's why we research, question assumptions and choose
+          technology based on the problem, not the trend.
+        </p>
+      </div>
+
+      <div class="thinking-words">
+        <span>WHY?</span>
+        <span>WHAT IF?</span>
+        <span>WHAT'S BETTER?</span>
+      </div>
+    </section>
+
+    <!-- Learning and Exploring -->
+    <section class="exploration-section">
+      <div class="section-number">03 / ALWAYS EXPLORING</div>
+
+      <div class="exploration-content">
+        <span class="eyebrow">LEARN. EXPERIMENT. BUILD.</span>
+
+        <h2>
+          We are still learning.
+          <span>Still exploring. Still building.</span>
+        </h2>
+
+        <p>
+          Technology never stands still, and neither do we. Research
+          and experimentation are part of our everyday work.
+        </p>
+
+        <div class="closing-statement">
+          We may be small in number.
+          <span>We don't intend to be small in thinking.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="contact-section">
+      <span class="eyebrow">LET'S START WITH A QUESTION</span>
+
+      <h2>Have a problem worth solving?</h2>
+
+      <p>Let's think it through together.</p>
+
+      <a href="/#contact" class="cta-button">
+        Start a conversation <span>↗</span>
+      </a>
+    </section>
+
+  </main>
+</Layout>
+
+<style>
+  .about-page {
+    background: #080d1b;
+    color: #eaf0ff;
+    overflow: hidden;
+  }
+
+  .eyebrow {
+    color: #438fff;
+    font-size: 0.73rem;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+  }
+
+  .section-number {
+    color: #66809f;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  .hero {
+    position: relative;
+    max-width: 1200px;
+    min-height: 700px;
+    margin: auto;
+    padding: 145px 7% 100px;
+  }
+
+  .hero h1 {
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    line-height: 1.04;
+    letter-spacing: -4px;
+    margin: 30px 0;
+  }
+
+  .hero h1 span,
+  .team-content h2 span,
+  .thinking-content h2 span,
+  .exploration-content h2 span,
+  .closing-statement span {
+    color: #438fff;
+  }
+
+  .hero-description {
+    max-width: 640px;
+    color: #a5b1c9;
+    font-size: 1.08rem;
+    line-height: 1.9;
+  }
+
+  .hero-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    max-width: 650px;
+    margin-top: 45px;
+  }
+
+  .note-line {
+    width: 3px;
+    min-width: 3px;
+    height: 55px;
+    background: #438fff;
+  }
+
+  .hero-note p {
+    margin: 0;
+    color: #eaf0ff;
+    font-size: 1.02rem;
+    font-weight: 600;
+    line-height: 1.7;
+  }
+
+  .hero-decoration {
+    display: flex;
+    gap: 35px;
+    margin-top: 85px;
+    color: #526783;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  .team-section {
+    padding: 115px 7%;
+    background: #0c1426;
+    display: grid;
+    grid-template-columns: 0.65fr 1.5fr;
+    gap: 45px;
+  }
+
+  .team-content {
+    max-width: 750px;
+  }
+
+  .team-content h2 {
+    font-size: clamp(2.2rem, 4.5vw, 4rem);
+    line-height: 1.2;
+    letter-spacing: -2px;
+    margin: 0 0 25px;
+  }
+
+  .team-content p,
+  .thinking-content p,
+  .exploration-content p,
+  .contact-section p {
+    color: #a5b1c9;
+    font-size: 1.03rem;
+    line-height: 1.9;
+  }
+
+  .team-visual {
+    grid-column: 2;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 35px;
+    border: 1px solid #1d2b45;
+    border-radius: 12px;
+    background: #101b30;
+  }
+
+  .team-count strong {
+    display: block;
+    color: #438fff;
+    font-size: 5rem;
+    line-height: 1;
+    letter-spacing: -4px;
+  }
+
+  .team-count span {
+    display: block;
+    margin-top: 12px;
+    color: #8fa2bf;
+    font-size: 0.68rem;
+    letter-spacing: 1.5px;
+  }
+
+  .team-lines {
+    display: flex;
+    flex: 1;
+    align-items: center;
+    gap: 9px;
+    height: 85px;
+  }
+
+  .team-lines span {
+    flex: 1;
+    height: 100%;
+    border-radius: 4px;
+    background: linear-gradient(to top, #1b3d70, #438fff);
+    opacity: 0.8;
+  }
+
+  .team-lines span:nth-child(2),
+  .team-lines span:nth-child(6) {
+    height: 65%;
+  }
+
+  .team-lines span:nth-child(3),
+  .team-lines span:nth-child(5) {
+    height: 85%;
+  }
+
+  .team-lines span:nth-child(4) {
+    height: 55%;
+  }
+
+  .thinking-section {
+    padding: 120px 7%;
+  }
+
+  .thinking-content {
+    max-width: 850px;
+    margin: 85px auto 0;
+  }
+
+  .thinking-content h2 {
+    font-size: clamp(3rem, 7vw, 6rem);
+    line-height: 1.08;
+    letter-spacing: -3px;
+    margin: 25px 0;
+  }
+
+  .thinking-content p {
+    max-width: 650px;
+    margin-bottom: 20px;
+  }
+
+  .thinking-words {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    max-width: 850px;
+    margin: 75px auto 0;
+    padding-top: 25px;
+    border-top: 1px solid #1d2b45;
+    color: #66809f;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+  }
+
+  .exploration-section {
+    padding: 115px 7%;
+    background: #0c1426;
+  }
+
+  .exploration-content {
+    max-width: 950px;
+    margin: 80px auto 0;
+  }
+
+  .exploration-content h2 {
+    font-size: clamp(2.7rem, 6vw, 5rem);
+    line-height: 1.15;
+    letter-spacing: -2.5px;
+    margin: 25px 0;
+  }
+
+  .exploration-content p {
+    max-width: 650px;
+  }
+
+  .closing-statement {
+    margin-top: 65px;
+    padding-top: 35px;
+    border-top: 1px solid #1d2b45;
+    font-size: clamp(1.5rem, 3vw, 2.4rem);
+    font-weight: 700;
+    line-height: 1.5;
+  }
+
+  .closing-statement span {
+    display: block;
+  }
+
+  .contact-section {
+    padding: 125px 7%;
+    text-align: center;
+    background: linear-gradient(135deg, #101c35, #0b1224);
+  }
+
+  .contact-section h2 {
+    margin: 25px 0 15px;
+    font-size: clamp(2.3rem, 5vw, 4rem);
+    letter-spacing: -2px;
+  }
+
+  .contact-section p {
+    margin-bottom: 30px;
+  }
+
+  .cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 18px;
+    padding: 16px 25px;
+    border-radius: 7px;
+    background: #347fe8;
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background 0.25s, transform 0.25s;
+  }
+
+  .cta-button:hover {
+    background: #2268ca;
+    transform: translateY(-3px);
+  }
+
+  @media (max-width: 800px) {
+    .team-section {
+      grid-template-columns: 1fr;
+      gap: 35px;
+    }
+
+    .team-visual {
+      grid-column: 1;
+    }
+  }
+
+  @media (max-width: 600px) {
+    .hero {
+      min-height: auto;
+      padding-top: 100px;
+    }
+
+    .hero h1 {
+      letter-spacing: -2px;
+    }
+
+    .hero-decoration {
+      gap: 15px;
+      font-size: 0.6rem;
+    }
+
+    .team-section,
+    .thinking-section,
+    .exploration-section {
+      padding-top: 80px;
+      padding-bottom: 80px;
+    }
+
+    .team-visual {
+      padding: 22px;
+      gap: 20px;
+    }
+
+    .team-count strong {
+      font-size: 3.5rem;
+    }
+
+    .thinking-content,
+    .exploration-content {
+      margin-top: 55px;
+    }
+
+    .thinking-content h2,
+    .exploration-content h2 {
+      letter-spacing: -1.5px;
+    }
+
+    .thinking-words {
+      flex-wrap: wrap;
+      justify-content: flex-start;
+      gap: 18px;
+    }
+
+    .closing-statement span {
+      margin-top: 8px;
+    }
+  }
+</style>
