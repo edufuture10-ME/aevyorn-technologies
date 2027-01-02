@@ -29,7 +29,7 @@ import Layout from '../layouts/Layout.astro';
         <a href="#problem">Find a Solution</a>
         <a href="#services">What We Build</a>
         <a href="#inside">Inside Aevyron</a>
-        <a href="#process">Our Process</a>
+        <a href="#about">About Us</a>
         <a href="#contact" class="nav-cta">Let's Talk</a>
       </div>
     </nav>
@@ -629,74 +629,145 @@ import Layout from '../layouts/Layout.astro';
     </section>
 
 
-    <!-- 6. HOW WE WORK -->
-    <section id="process" class="section-block process-section">
+    <!-- 6. ABOUT AEVYRON -->
+    <section id="about" class="section-block about-section">
       <div class="section-container">
 
-        <div class="section-heading">
-          <span class="section-label">A CLEAR PATH FORWARD</span>
+        <div class="about-layout">
 
-          <h2>
-            From your idea
-            <span>to a working solution.</span>
-          </h2>
+          <div class="about-intro">
+            <span class="section-label">ABOUT AEVYRON</span>
 
-          <p>
-            Here's what happens when you start a project with Aevyron.
-          </p>
-        </div>
+            <h2>
+              Small team.<br />
+              Deep thinking.<br />
+              <span>Meaningful work.</span>
+            </h2>
 
-        <div class="process-list">
+            <p>
+              We are a small team of curious minds who spend more time
+              understanding, researching and solving problems than
+              simply writing code.
+            </p>
 
-          <article class="process-step">
-            <span class="process-number">01</span>
-            <div>
-              <h3>You share your idea</h3>
-              <p>Tell us what you need and what you're trying to achieve.</p>
+            <a href="/about-us" class="text-link">
+              Discover Aevyron ↗
+            </a>
+          </div>
+
+          <div class="about-highlight">
+            <span class="highlight-label">OUR WAY OF THINKING</span>
+
+            <h3>We don't hire people to repeat tasks.</h3>
+
+            <p>
+              We bring people together to rethink how things can be done.
+            </p>
+
+            <div class="about-keywords">
+              <span>THINK</span>
+              <span>QUESTION</span>
+              <span>CREATE</span>
             </div>
-            <span class="process-tag">DISCOVER</span>
-          </article>
-
-          <article class="process-step">
-            <span class="process-number">02</span>
-            <div>
-              <h3>We understand the problem</h3>
-              <p>We discuss your requirements, users and possible solutions.</p>
-            </div>
-            <span class="process-tag">UNDERSTAND</span>
-          </article>
-
-          <article class="process-step">
-            <span class="process-number">03</span>
-            <div>
-              <h3>We plan the solution</h3>
-              <p>We define scope, features, technology and estimated cost.</p>
-            </div>
-            <span class="process-tag">PLAN</span>
-          </article>
-
-          <article class="process-step">
-            <span class="process-number">04</span>
-            <div>
-              <h3>We build and test</h3>
-              <p>We develop the solution, review feedback and test quality.</p>
-            </div>
-            <span class="process-tag">DEVELOP</span>
-          </article>
-
-          <article class="process-step">
-            <span class="process-number">05</span>
-            <div>
-              <h3>We launch and support</h3>
-              <p>We deploy, improve and provide ongoing technical support.</p>
-            </div>
-            <span class="process-tag">DELIVER</span>
-          </article>
+          </div>
 
         </div>
 
       </div>
     </section>
+
+    <style>
+      /* ABOUT AEVYRON */
+      .about-section {
+        background: #0c1426;
+      }
+
+      .about-layout {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 65px;
+        align-items: center;
+      }
+
+      .about-intro h2 {
+        font-size: clamp(2.5rem, 5vw, 4.5rem);
+        line-height: 1.15;
+        letter-spacing: -2px;
+        margin: 25px 0;
+      }
+
+      .about-intro h2 span {
+        display: block;
+        color: #438fff;
+      }
+
+      .about-intro p {
+        max-width: 550px;
+        color: #9ca3af;
+        line-height: 1.9;
+      }
+
+      .about-intro .text-link {
+        display: inline-block;
+        margin-top: 25px;
+        color: #60a5fa;
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .about-highlight {
+        padding: 40px;
+        background: #111c30;
+        border: 1px solid #1e2d46;
+        border-radius: 16px;
+      }
+
+      .highlight-label {
+        color: #60a5fa;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 2px;
+      }
+
+      .about-highlight h3 {
+        font-size: 30px;
+        line-height: 1.4;
+        margin: 30px 0 15px;
+      }
+
+      .about-highlight p {
+        color: #9ca3af;
+        line-height: 1.8;
+      }
+
+      .about-keywords {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 35px;
+      }
+
+      .about-keywords span {
+        padding: 9px 13px;
+        border: 1px solid #263c5b;
+        border-radius: 6px;
+        color: #60a5fa;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 1px;
+      }
+
+      @media (max-width: 768px) {
+        .about-layout {
+          grid-template-columns: 1fr;
+          gap: 40px;
+        }
+
+        .about-highlight {
+          padding: 28px;
+        }
+      }
+    </style>
 
 
     <!-- 7. CONTACT -->
@@ -805,7 +876,7 @@ import Layout from '../layouts/Layout.astro';
           <a href="#problem">Find a Solution</a>
           <a href="#services">What We Build</a>
           <a href="#inside">Inside Aevyron</a>
-          <a href="#process">Our Process</a>
+          <a href="#about">About Us</a>
           <a href="/research-development">Research & Development</a>
         </div>
 
